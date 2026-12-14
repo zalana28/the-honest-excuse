@@ -1,7 +1,7 @@
 # Notes — The Honest Excuse
 
 Bounty: `u-jackxyz72-the-honest-excuse-edcdb268` ($2 pot, top 10 paid, free entry, deadline 2026-12-15T16:20Z).
-Contract from the kit (`competition.yaml` / `RULES.txt`, downloaded to `../the-honest-excuse-kit/`): 
+Contract from the kit (`competition.yaml` / `RULES.txt`, downloaded to `../the-honest-excuse-kit/`):
 program in `main.py` or `main.ts` writes one text to `/output/entry.txt`; gate = UTF-8, 1–280 chars,
 not only whitespace. Judge weights, in order: (1) an excuse a boss might actually accept for late work,
 (2) funny — twist / unexpected confession / flat self-aware admission, not stock traffic or sick-pet lines,
@@ -32,4 +32,12 @@ Why this one:
 - **Relatable (4):** standup theatre, the dreaded "just checking in" message, and deadline-powered productivity are near-universal office experiences; nothing needs explaining.
 - **One line (5):** 189 characters, single sentence arc, no setup owed. Well under the 280-char gate, so no truncation risk.
 
-Deliberately avoided: traffic/pet/illness stock excuses (named as weak in the brief), blaming meetings or workload (complaint), and confessions with no redemption (padding, pure avoidance).
+Deliberately avoided: traffic/pet/illness stock excuses (named as weak in the judge brief), blaming meetings or workload (complaint), and confessions with no redemption (padding, pure avoidance).
+
+## Verification (revision pass)
+
+Re-ran the entry after the first build: `node main.ts` and `node main.mjs` with separate
+`OUTPUT_DIR`s produce byte-identical `entry.txt` (189 chars, one line, trailing newline),
+inside the 1–280 gate. No wording change on revision — shortening the line was considered
+and rejected: cutting "since Monday" or "annoyingly, it's good" removes either the
+standup-lie specificity or the kicker, the two details the judge criteria reward most.
